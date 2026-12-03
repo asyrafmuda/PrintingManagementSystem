@@ -52,8 +52,8 @@ Keperluan: PHP 8.2+ (Herd), Composer, MySQL (DBngin). Tak perlu Node / npm.
 
 ```bash
 cd ~/Documents/work
-git clone https://github.com/asyrafmuda/printingmanagementsystem.git
-cd printingmanagementsystem
+git clone https://github.com/asyrafmuda/PrintingManagementSystem.git
+cd PrintingManagementSystem
 
 composer install
 cp .env.example .env
